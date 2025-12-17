@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="shortcut icon" href="favicon.webp" type="image/x-icon">
+    <title>GeoFlow - Weather update in minimal and modern UI</title>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+
+
+            <form>
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" placeholder="Search for city..." id="input">
+                <button hidden id="btn">search</button>
+            </form>
+
+
+        </div>
+        <div class="hero">
+
+            <div class="left">
+                <div class="top">
+                    <h1 id="city-name"></h1>
+                    <h2 id="country"></h2>
+                </div>
+                <div class="bottom">
+                    <h1 id="temp"></h1>
+                    <div class="state" id="state">
+                
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="right">
+                <img src="" alt="" id="icon">
+            </div>
+
+
+        </div>
+
+        <div class="additional-data">
+            <div class="card">
+                <div class="left">
+                    <i class="fa-solid fa-temperature-arrow-up"></i>
+                </div>
+
+                <div class="right">
+                    <div class="title">Maximum</div>
+                    <div class="value" id="temp_max"></div>
+                </div>
+            </div>
+
+
+            <div class="card">
+                <div class="left">
+                    <i class="fa-solid fa-temperature-arrow-down"></i>
+                </div>
+
+                <div class="right">
+                    <div class="title">Minimum</div>
+                    <div class="value" id="temp_min"></div>
+                </div>
+
+            </div>
+
+
+            <div class="card">
+                <div class="left">
+                    <i class="fa-solid fa-water"></i>
+                </div>
+
+                <div class="right">
+                    <div class="title">Feels Like</div>
+                    <div class="value" id="feels_like"></div>
+                </div>
+
+            </div>
+
+
+
+            <div class="card">
+                <div class="left">
+                    <i class="fa-solid fa-droplet"></i>
+                </div>
+
+                <div class="right">
+                    <div class="title">Humidity</div>
+                    <div class="value" id="humidity"></div>
+                </div>
+
+            </div>
+        </div>
+        <!-- feels like, humidity, min max  -->
+        <script src="script.js"></script>
+</body>
+
+</html>
